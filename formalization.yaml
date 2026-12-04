@@ -29,7 +29,12 @@ sources:
     relationship: other
     note: >-
       Counting argument with induced stars and double stars. Informal write-up:
-      https://github.com/nadeaujonny/wowii-search/tree/main/conjectures-189-199
+      https://github.com/nadeaujonny/wowii-search/tree/main/conjectures-189-199 .
+      Novelty is unknown: web searches and the Formal Conjectures issue tracker
+      (December 2026) found no prior statement of this lemma, but no systematic
+      literature search was done. It is a partial result; Conjecture 199 stays open.
+      Context: issue #8744 in Formal Conjectures checks the conjecture on all graphs
+      with at most 11 vertices, and PR #8949 proves the case kappa(G) <= 1.
   - title: "Written on the Wall II: Conjectures of Graffiti.pc, Conjecture 199"
     authors:
       - "Ermelinda DeLaViña"
