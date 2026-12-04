@@ -1,8 +1,8 @@
 {
   "challenge_module": "Challenge",
   "solution_module": "Solution",
-  "theorem_names": ["PalomarTemplate.main_result"],
-  "definition_names": [],
+  "theorem_names": ["Wowii199.vertexConnectivity_add_three_le_largestInducedTreeSize", "Wowii199.conjecture199_of_split"],
+  "definition_names": ["Wowii199.largestInducedTreeSize", "Wowii199.vertexConnectivity"],
   "permitted_axioms": ["propext", "Quot.sound", "Classical.choice"],
   "enable_nanoda": true
 }
